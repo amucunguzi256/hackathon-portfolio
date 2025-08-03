@@ -1,0 +1,176 @@
+
+:root {
+  --primary: #1a73e8;
+  --accent: #ffc107;
+  --background: #f9f9f9;
+  --text: #333;
+  --card-bg: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--background);
+  color: var(--text);
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 960px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.hero {
+  background: var(--primary);
+  color: white;
+  padding: 3rem 1rem;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #0b2545;
+  padding: 1rem 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+
+.navbar a:hover {
+  color: var(--accent);
+}
+
+.section {
+  padding: 2rem 0;
+}
+
+h2 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.tag-list li {
+  background: var(--card-bg);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.tag-list li:hover {
+  transform: scale(1.05);
+}
+
+.card-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 1rem;
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.project-card {
+  background: var(--card-bg);
+  padding: 1rem;
+  border-left: 6px solid var(--primary);
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.project-card:hover {
+  background: #e3f2fd;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+input, textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #0c5ad8;
+}
+
+footer {
+  text-align: center;
+  background: #eee;
+  padding: 2rem 1rem;
+  margin-top: 2rem;
+}
+
+.back-to-top {
+  display: inline-block;
+  margin-top: 1rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: var(--primary);
+}
